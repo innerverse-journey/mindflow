@@ -1,0 +1,55 @@
+{
+    "sampling_rate": 256,
+    "duration": 300,
+    "channels": [
+        "TP9",
+        "AF7",
+        "AF8",
+        "TP10"
+    ],
+    "bands": {
+        "delta": [
+            0.5,
+            4
+        ],
+        "theta": [
+            4,
+            8
+        ],
+        "alpha": [
+            8,
+            12
+        ],
+        "beta": [
+            12,
+            30
+        ],
+        "gamma": [
+            30,
+            100
+        ]
+    },
+    "states": {
+        "deep": {
+            "dominant": "theta",
+            "amplitude": 15,
+            "variability": 0.2,
+            "noise_level": 0.1
+        },
+        "focused": {
+            "dominant": "alpha",
+            "amplitude": 12,
+            "variability": 0.3,
+            "noise_level": 0.15
+        },
+        "transitional": {
+            "dominant": [
+                "theta",
+                "alpha"
+            ],
+            "amplitude": 10,
+            "variability": 0.4,
+            "noise_level": 0.2
+        }
+    }
+}
